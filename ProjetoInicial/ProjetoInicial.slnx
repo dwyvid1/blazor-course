@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProjetoInicial/ProjetoInicial.Client/ProjetoInicial.Client.csproj" />
+  <Project Path="ProjetoInicial/ProjetoInicial/ProjetoInicial.csproj" />
+</Solution>

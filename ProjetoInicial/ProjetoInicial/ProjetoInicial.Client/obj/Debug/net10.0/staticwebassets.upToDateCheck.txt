@@ -1,0 +1,4 @@
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json
+C:\Users\deyvid.matheus\Dev\blazor-course\ProjetoInicial\ProjetoInicial\ProjetoInicial.Client\wwwroot\appsettings.Development.json
+C:\Users\deyvid.matheus\Dev\blazor-course\ProjetoInicial\ProjetoInicial\ProjetoInicial.Client\wwwroot\appsettings.json

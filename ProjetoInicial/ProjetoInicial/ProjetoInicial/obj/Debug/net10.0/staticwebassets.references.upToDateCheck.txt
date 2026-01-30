@@ -1,0 +1,2 @@
+C:\Users\deyvid.matheus\Dev\blazor-course\ProjetoInicial\ProjetoInicial\ProjetoInicial.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\deyvid.matheus\Dev\blazor-course\ProjetoInicial\ProjetoInicial\ProjetoInicial.Client\obj\Debug\net10.0\staticwebassets.build.json
