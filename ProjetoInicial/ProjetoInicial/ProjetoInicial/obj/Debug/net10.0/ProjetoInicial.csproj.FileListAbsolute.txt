@@ -107,3 +107,4 @@ C:\Users\deyvid.matheus\Dev\blazor-course\ProjetoInicial\ProjetoInicial\ProjetoI
 C:\Users\deyvid.matheus\Dev\blazor-course\ProjetoInicial\ProjetoInicial\ProjetoInicial\obj\Debug\net10.0\ProjetoInicial.pdb
 C:\Users\deyvid.matheus\Dev\blazor-course\ProjetoInicial\ProjetoInicial\ProjetoInicial\obj\Debug\net10.0\ProjetoInicial.genruntimeconfig.cache
 C:\Users\deyvid.matheus\Dev\blazor-course\ProjetoInicial\ProjetoInicial\ProjetoInicial\obj\Debug\net10.0\ref\ProjetoInicial.dll
+C:\Users\deyvid.matheus\Dev\blazor-course\ProjetoInicial\ProjetoInicial\ProjetoInicial\obj\Debug\net10.0\ProjetoInicial.sourcelink.json

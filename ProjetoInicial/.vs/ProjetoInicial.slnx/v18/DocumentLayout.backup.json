@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\deyvid.matheus\\Dev\\blazor-course\\ProjetoInicial\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1D5527AD-91CC-4438-8AAA-C1F6EF72E9C8}|ProjetoInicial\\ProjetoInicial\\ProjetoInicial.csproj|c:\\users\\deyvid.matheus\\dev\\blazor-course\\projetoinicial\\projetoinicial\\projetoinicial\\components\\pages\\teste.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1D5527AD-91CC-4438-8AAA-C1F6EF72E9C8}|ProjetoInicial\\ProjetoInicial\\ProjetoInicial.csproj|solutionrelative:projetoinicial\\projetoinicial\\components\\pages\\teste.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{22A1BF8A-15C6-AFD2-7826-718D55847C30}|ProjetoInicial\\ProjetoInicial\\ProjetoInicial.csproj|c:\\users\\deyvid.matheus\\dev\\blazor-course\\projetoinicial\\projetoinicial\\projetoinicial\\components\\pages\\teste.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{22A1BF8A-15C6-AFD2-7826-718D55847C30}|ProjetoInicial\\ProjetoInicial\\ProjetoInicial.csproj|solutionrelative:projetoinicial\\projetoinicial\\components\\pages\\teste.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1D5527AD-91CC-4438-8AAA-C1F6EF72E9C8}|ProjetoInicial\\ProjetoInicial\\ProjetoInicial.csproj|c:\\users\\deyvid.matheus\\dev\\blazor-course\\projetoinicial\\projetoinicial\\projetoinicial\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1D5527AD-91CC-4438-8AAA-C1F6EF72E9C8}|ProjetoInicial\\ProjetoInicial\\ProjetoInicial.csproj|solutionrelative:projetoinicial\\projetoinicial\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{22A1BF8A-15C6-AFD2-7826-718D55847C30}|ProjetoInicial\\ProjetoInicial\\ProjetoInicial.csproj|c:\\users\\deyvid.matheus\\dev\\blazor-course\\projetoinicial\\projetoinicial\\projetoinicial\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{22A1BF8A-15C6-AFD2-7826-718D55847C30}|ProjetoInicial\\ProjetoInicial\\ProjetoInicial.csproj|solutionrelative:projetoinicial\\projetoinicial\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -32,7 +32,7 @@
               "RelativeDocumentMoniker": "ProjetoInicial\\ProjetoInicial\\Components\\Pages\\Teste.razor",
               "ToolTip": "C:\\Users\\deyvid.matheus\\Dev\\blazor-course\\ProjetoInicial\\ProjetoInicial\\ProjetoInicial\\Components\\Pages\\Teste.razor",
               "RelativeToolTip": "ProjetoInicial\\ProjetoInicial\\Components\\Pages\\Teste.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-30T18:52:26.263Z",
               "EditorCaption": ""
@@ -47,8 +47,7 @@
               "RelativeToolTip": "ProjetoInicial\\ProjetoInicial\\Components\\Pages\\Home.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T18:50:54.101Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T18:50:54.101Z"
             }
           ]
         }
